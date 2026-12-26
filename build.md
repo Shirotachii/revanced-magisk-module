@@ -12,7 +12,7 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 Patches: MorpheApp/patches-2.8.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
 
-Patches: RookieEnough/patches-1.8.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)
+Patches: RookieEnough/patches-2.0.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
